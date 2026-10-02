@@ -88,4 +88,4 @@ The project may later be extended with:
 
 ##  Project Status
 
- Currently in the planning and database design stage.
+ Currently working on database and tables creation on workbench
